@@ -1,4 +1,4 @@
-Welcome to the laravelVue wiki!
+Welcome to the laravelVue wiki! \n
 hướng dẫn cài đặt
 b1: composer install
 b2: make migrate-laravel
